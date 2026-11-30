@@ -25,5 +25,9 @@ Being a very basic project, there are many ways to expand upon the things I used
 
 Here is the program in its final phase
 
+# Video Demo
+https://drive.google.com/file/d/1LwmzDLEBjKXlR161zBJXd_2jeliatX3w/view?usp=drive_link
+
+Here is a demo of how to use the program
 # Conclusion
 Thank you to do those currently reading this, I made this project on a whim and because I don't have permission to post any other projects, nor do I really have one of my own. Despite that, I made this placeholder to work on my portfolio skills, making sure I can cover future projects correctly on here when I complete them. In other words, this is for practice.
