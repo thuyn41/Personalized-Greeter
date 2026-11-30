@@ -17,8 +17,8 @@ I made this program from nothing, using online instructions to install and hook 
 Being a very basic project, there are many ways to expand upon the things I used here, being iostream and strings. This year, I barely have any coding projects so this project was a very appreciated refresher on the very basics of coding. In reference to what I said about the other project I have on Github, this project did help me get used to making things from scratch.
 
 # Next steps
-- I could create a program that returns specified messages depending on the string entered by the user
-- It's also possible to combine this with what I learned from Machine Learning to create a text predictor
+- I could create a program that returns specified messages depending on the string entered by the user.
+- It's also possible to combine this with what I learned from Machine Learning to create a text predictor.
 
 # Images
 <img width="750" height="225" alt="image" src="https://github.com/user-attachments/assets/e00a504d-1ef0-4eec-b7cf-179816c6b8a4" />
